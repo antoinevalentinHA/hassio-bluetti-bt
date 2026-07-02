@@ -1,2 +1,2 @@
 homeassistant
-bluetti-bt-lib==0.1.5b1
+https://github.com/antoinevalentinHA/bluetti-bt-lib/releases/download/v1.0.0/bluetti_bt_lib-1.0.0-py3-none-any.whl
