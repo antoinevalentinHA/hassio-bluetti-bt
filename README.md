@@ -1,3 +1,11 @@
+> **Maintained fork.** This fork is loaded by a production Home Assistant installation
+> ([Arsenal](https://github.com/antoinevalentinHA/arsenal)) and is kept in working order for that reason.
+> Served branch: `main`. Upstream: [`Patrick762/hassio-bluetti-bt`](https://github.com/Patrick762/hassio-bluetti-bt).
+> Fixes are proposed upstream whenever upstream can take them.
+> Original upstream README follows.
+
+---
+
 # hassio-bluetti-bt
 [![hacs_badge](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://github.com/hacs/integration)
 [![Validate with hassfest](https://github.com/Patrick762/hassio-bluetti-bt/actions/workflows/hassfest_validation.yml/badge.svg)](https://github.com/Patrick762/hassio-bluetti-bt/actions/workflows/hassfest_validation.yml)
