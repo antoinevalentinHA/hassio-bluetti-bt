@@ -1,6 +1,7 @@
 > **Maintained fork.** This fork is loaded by a production Home Assistant installation
 > ([Arsenal](https://github.com/antoinevalentinHA/arsenal)) and is kept in working order for that reason.
-> Served branch: `main`. Upstream: [`Patrick762/hassio-bluetti-bt`](https://github.com/Patrick762/hassio-bluetti-bt).
+> Arsenal vendors a snapshot of `custom_components/bluetti_bt/` rather than installing from a branch.
+> Upstream: [`Patrick762/hassio-bluetti-bt`](https://github.com/Patrick762/hassio-bluetti-bt).
 > Fixes are proposed upstream whenever upstream can take them.
 > Original upstream README follows.
 
